@@ -2,6 +2,8 @@
 
 React, Axios ve json-server ile kişi ekleme, arama, güncelleme ve silme yapılan rehber uygulaması.
 
+![Uygulama ekrani](docs/ekran.png)
+
 ## Özellikler
 
 - Kişileri json-server'dan listeleme
